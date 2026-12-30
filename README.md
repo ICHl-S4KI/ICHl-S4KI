@@ -1,4 +1,8 @@
-UHMUHM WIP OKAY IM WORKING ON IT
+<img width="1280" height="77" alt="1000326632" src="https://github.com/user-attachments/assets/f67225d3-5847-4953-87ec-0bec94d4928d" />
+
+
+
+
 
 <img width="1000" height="811" alt="1000326628" src="https://github.com/user-attachments/assets/8b9b9d73-075c-4ab1-a577-221945698240" />
 
