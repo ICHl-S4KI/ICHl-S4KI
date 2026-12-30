@@ -1,3 +1,9 @@
 UHMUHM WIP OKAY IM WORKING ON IT
-<img width="735" height="928" alt="1000326512" src="https://github.com/user-attachments/assets/ebad9141-4a3c-451d-a116-4723e8fd02ec" />
 
+<img width="1000" height="811" alt="1000326628" src="https://github.com/user-attachments/assets/8b9b9d73-075c-4ab1-a577-221945698240" />
+
+hi
+
+---
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31bjh3l3xkym75bx54ohrnmzim24&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31bjh3l3xkym75bx54ohrnmzim24&redirect=true)
