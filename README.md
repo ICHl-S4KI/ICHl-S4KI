@@ -10,7 +10,7 @@
 
 ㅤㅤ[straw](https://ichi-saki.straw.page/) ㅤㅤㅤ[ata](https://ichi-saki.atabook.org/) ㅤㅤㅤ[pronouns.cc](https://pronouns.cc/@ichi-saki) 
 
-[sprout.spot](https://rwyryou.sprout.spot) ㅤㅤㅤ[spotify](https://open.spotify.com/user/31bjh3l3xkym75bx54ohrnmzim24?si=2ah095faQ-iucfkUYjTblQ&utm_source=copy-link&sci=spotify%3Acard-) ㅤㅤ[twt](https://x.com/haruk4wa)
+[sprout.spot](https://rwyryou.sprout.spot) ㅤㅤ[spotify](https://open.spotify.com/user/31bjh3l3xkym75bx54ohrnmzim24?si=2ah095faQ-iucfkUYjTblQ&utm_source=copy-link&sci=spotify%3Acard-) ㅤㅤㅤ[twt](https://x.com/haruk4wa)
 
 ---
 
